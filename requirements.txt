@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+beautifulsoup4
+feedparser
+requests
+chromadb
+sentence-transformers
+scikit-learn
+python-dotenv
+pytest
+pandas
+numpy
+plotly
+hdbscan
+groq
+trafilatura
